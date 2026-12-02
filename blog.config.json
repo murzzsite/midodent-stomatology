@@ -1,0 +1,39 @@
+{
+  "siteName": "Мидодент",
+  "siteUrl": "https://xn--d1aadjtke9a.xn--p1ai",
+  "lang": "ru",
+  "repo": "murzzsite/midodent-stomatology",
+  "ref": "634MWNN56U",
+  "workerUrl": "https://lead-relay.leestygpt.workers.dev",
+  "blogTitle": "Блог",
+  "blogDescription": "Статьи стоматологии Мидодент на Селигерской: лечение и профессиональная чистка зубов, протезирование, имплантация, диагностика.",
+  "homeTitle": "Полезные статьи",
+  "author": {
+    "name": "Стоматология Мидодент",
+    "jobTitle": "",
+    "type": "Organization"
+  },
+  "ctaTitle": "Хотите узнать, что нужно именно вам?",
+  "ctaText": "Запишитесь на осмотр: врач посмотрит, ответит на вопросы и назовёт стоимость до начала лечения.",
+  "ctaButton": "Записаться на приём",
+  "ctaUrl": "/#form",
+  "disclaimer": "Статья носит информационный характер и не заменяет консультацию врача. Есть противопоказания, нужна консультация врача.",
+  "telegramNotify": true,
+  "cadenceDays": 7,
+  "homeLatest": 3,
+  "staticPages": [
+    "/",
+    "/privacy.html"
+  ],
+  "indexNowKey": "48a47650699e6423889ba9b1ec94d10c",
+  "previewSecret": "8d740bca88b152e0",
+  "theme": {
+    "accent": "var(--clr-accent)",
+    "accent-soft": "var(--clr-accent-light)",
+    "bg": "var(--clr-bg)",
+    "surface": "var(--clr-white)",
+    "ink": "var(--clr-ink)",
+    "soft": "var(--clr-bg-soft)",
+    "line": "var(--clr-line)"
+  }
+}
