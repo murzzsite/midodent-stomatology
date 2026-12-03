@@ -1,16 +1,14 @@
 {
   "site": "https://xn--d1aadjtke9a.xn--p1ai",
-  "updated": "2026-12-02",
-  "awaiting": [
+  "updated": "2026-12-03",
+  "awaiting": [],
+  "scheduled": [],
+  "published": [
     {
       "slug": "professionalnaya-chistka-zubov",
-      "path": "articles/professionalnaya-chistka-zubov.md",
       "title": "Профессиональная чистка зубов: что входит, как часто её делать и сколько она стоит",
-      "description": "Из чего состоит профессиональная чистка зубов: ультразвук, Air Flow, полировка. Чем она отличается от домашней чистки, как часто её делать, какие есть ограничения и сколько она стоит в Мидодент на Селигерской.",
-      "reading_time": "8 мин чтения",
-      "preview_url": "https://xn--d1aadjtke9a.xn--p1ai/blog/preview/2a7a0bb422a4/professionalnaya-chistka-zubov/"
+      "url": "https://xn--d1aadjtke9a.xn--p1ai/blog/professionalnaya-chistka-zubov/",
+      "date": "2026-12-03"
     }
-  ],
-  "scheduled": [],
-  "published": []
+  ]
 }
