@@ -63,6 +63,7 @@
       });
       if (!resp.ok) throw new Error('HTTP ' + resp.status);
       btn.textContent = 'Заявка отправлена ✓';
+      if (typeof ym === 'function') ym(114870297, 'reachGoal', 'lead');
       form.reset();
     } catch (err) {
       console.error(err);
