@@ -1,17 +1,14 @@
 {
   "site": "https://xn--d1aadjtke9a.xn--p1ai",
   "updated": "2026-12-08",
-  "awaiting": [
+  "awaiting": [],
+  "scheduled": [
     {
       "slug": "koronka-cirkonij-ili-metallokeramika",
-      "path": "articles/koronka-cirkonij-ili-metallokeramika.md",
       "title": "Коронка из диоксида циркония или металлокерамика: чем отличаются и как выбирают",
-      "description": "Чем отличаются циркониевая и металлокерамическая коронки, сколько они стоят в Мидодент на Селигерской и какие вопросы задать врачу до выбора.",
-      "reading_time": "2 мин чтения",
-      "preview_url": "https://xn--d1aadjtke9a.xn--p1ai/blog/preview/fed4ba9c9cec/koronka-cirkonij-ili-metallokeramika/"
+      "date": "2026-12-10"
     }
   ],
-  "scheduled": [],
   "published": [
     {
       "slug": "professionalnaya-chistka-zubov",
